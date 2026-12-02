@@ -1,6 +1,6 @@
 LTspice 24.1.9 for Windows
-Circuit: C:\Users\Ezequiel\Documents\LAB\Laboratorio_Analogica\TP6\control_servo.net
-Start Time: Wed Oct  8 18:04:47 2025
+Circuit: C:\Users\Ezequiel\Documents\LABORATORIO DE ELECTRÓNICA ANALÓGICA\CARPETA DEL FINAL\Laboratorio_Analogica\hardware\sistemas_solares_1\control_servo.net
+Start Time: Fri Nov 27 16:13:14 2026
 solver = Normal
 Maximum thread count: 8
 tnom = 27
@@ -40,10 +40,10 @@ Gmin = 4.67273e-13
 Gmin = 0
 Gmin stepping succeeded in finding the operating point.
 
-Total elapsed time: 0.555 seconds.
+Total elapsed time: 0.491 seconds.
 
 Files loaded:
-C:\Users\Ezequiel\Documents\LAB\Laboratorio_Analogica\TP6\control_servo.net
+C:\Users\Ezequiel\Documents\LABORATORIO DE ELECTRÓNICA ANALÓGICA\CARPETA DEL FINAL\Laboratorio_Analogica\hardware\sistemas_solares_1\control_servo.net
 C:\Users\Ezequiel\AppData\Local\LTspice\lib\cmp\standard.bjt
 C:\Users\Ezequiel\AppData\Local\LTspice\lib\sub\LTC.lib
 
