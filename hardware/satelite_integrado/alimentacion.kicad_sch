@@ -680,7 +680,7 @@
 			(uuid "2f638113-64f7-4ed2-91fa-84b307c7e36a")
 		)
 		(instances
-			(project ""
+			(project "circuitos"
 				(path "/a0aa5472-87de-4e10-861a-104b546c9985/12fee0ca-17f3-4fe1-9130-e91f8b0b7175"
 					(reference "J2")
 					(unit 1)
@@ -748,7 +748,7 @@
 			(uuid "47c9daf8-86cd-4b94-b588-356570aac406")
 		)
 		(instances
-			(project ""
+			(project "circuitos"
 				(path "/a0aa5472-87de-4e10-861a-104b546c9985/12fee0ca-17f3-4fe1-9130-e91f8b0b7175"
 					(reference "J1")
 					(unit 1)
@@ -834,7 +834,7 @@
 			(uuid "14222b77-15cd-40ff-9f92-4567cd1d9063")
 		)
 		(instances
-			(project ""
+			(project "circuitos"
 				(path "/a0aa5472-87de-4e10-861a-104b546c9985/12fee0ca-17f3-4fe1-9130-e91f8b0b7175"
 					(reference "D5")
 					(unit 1)
@@ -907,7 +907,7 @@
 			(uuid "fed5413a-b559-4899-afa0-08518cf8cc01")
 		)
 		(instances
-			(project ""
+			(project "circuitos"
 				(path "/a0aa5472-87de-4e10-861a-104b546c9985/12fee0ca-17f3-4fe1-9130-e91f8b0b7175"
 					(reference "U7")
 					(unit 1)
@@ -977,7 +977,7 @@
 			(uuid "3c0b6bcd-fbd4-4120-b3b1-fa1065b12314")
 		)
 		(instances
-			(project ""
+			(project "circuitos"
 				(path "/a0aa5472-87de-4e10-861a-104b546c9985/12fee0ca-17f3-4fe1-9130-e91f8b0b7175"
 					(reference "C1")
 					(unit 1)

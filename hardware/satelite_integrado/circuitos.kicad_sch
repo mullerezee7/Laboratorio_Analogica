@@ -48,8 +48,8 @@
 		)
 	)
 	(sheet
-		(at 154.94 64.77)
-		(size 12.7 3.81)
+		(at 55.88 59.69)
+		(size 46.99 35.56)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -63,8 +63,8 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "12fee0ca-17f3-4fe1-9130-e91f8b0b7175")
-		(property "Sheetname" "alimentacion"
-			(at 154.94 64.0584 0)
+		(property "Sheetname" "Alimentacion"
+			(at 55.88 58.9784 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -72,13 +72,14 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "alimentacion.kicad_sch"
-			(at 154.94 69.1646 0)
+		(property "Sheetfile" "Alimentacion.kicad_sch"
+			(at 55.88 95.8346 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left top)
+				(hide yes)
 			)
 		)
 		(instances
@@ -90,8 +91,94 @@
 		)
 	)
 	(sheet
-		(at 153.67 40.64)
-		(size 12.7 3.81)
+		(at 210.82 60.96)
+		(size 43.18 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "22d86843-bd3a-4ecb-980f-94cab55ccd16")
+		(property "Sheetname" "Sistemas_solares_2"
+			(at 210.82 60.2484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sistemas_solares_2.kicad_sch"
+			(at 210.82 92.0246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "circuitos"
+				(path "/a0aa5472-87de-4e10-861a-104b546c9985"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 123.19 106.68)
+		(size 50.8 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6f4e26b1-4d37-4901-a064-161d27739a9b")
+		(property "Sheetname" "Sistemas_temperatura"
+			(at 123.19 105.9684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sistemas_temperatura.kicad_sch"
+			(at 123.19 140.2846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "circuitos"
+				(path "/a0aa5472-87de-4e10-861a-104b546c9985"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 133.35 29.21)
+		(size 43.18 33.02)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -105,8 +192,8 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "bce74864-28b0-4450-876a-ee8229fd752e")
-		(property "Sheetname" "monitoreo_termico"
-			(at 153.67 39.9284 0)
+		(property "Sheetname" "Sistemas_solares_1"
+			(at 133.35 28.4984 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -114,13 +201,14 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "monitoreo_termico.kicad_sch"
-			(at 153.67 45.0346 0)
+		(property "Sheetfile" "Sistemas_solares_1.kicad_sch"
+			(at 133.35 62.8146 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left top)
+				(hide yes)
 			)
 		)
 		(instances

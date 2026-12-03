@@ -620,11 +620,19 @@
     ],
     [
       "12fee0ca-17f3-4fe1-9130-e91f8b0b7175",
-      "alimentacion"
+      "Alimentacion"
     ],
     [
       "bce74864-28b0-4450-876a-ee8229fd752e",
-      "monitoreo_termico"
+      "Sistemas_solares_1"
+    ],
+    [
+      "22d86843-bd3a-4ecb-980f-94cab55ccd16",
+      "Sistemas_solares_2"
+    ],
+    [
+      "6f4e26b1-4d37-4901-a064-161d27739a9b",
+      "Sistemas_temperatura"
     ]
   ],
   "text_variables": {}
