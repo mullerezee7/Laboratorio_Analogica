@@ -22,10 +22,10 @@
 		)
 		(uuid "12fee0ca-17f3-4fe1-9130-e91f8b0b7175")
 		(property "Sheetname" "Alimentacion"
-			(at 55.88 58.9784 0)
+			(at 55.88 58.7244 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.778 1.778)
 				)
 				(justify left bottom)
 			)
@@ -65,10 +65,10 @@
 		)
 		(uuid "22d86843-bd3a-4ecb-980f-94cab55ccd16")
 		(property "Sheetname" "Sistemas_solares_2"
-			(at 210.82 60.2484 0)
+			(at 210.82 59.9944 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.778 1.778)
 				)
 				(justify left bottom)
 			)
@@ -108,10 +108,10 @@
 		)
 		(uuid "6f4e26b1-4d37-4901-a064-161d27739a9b")
 		(property "Sheetname" "Sistemas_temperatura"
-			(at 123.19 105.9684 0)
+			(at 123.19 105.7144 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.778 1.778)
 				)
 				(justify left bottom)
 			)
@@ -151,10 +151,10 @@
 		)
 		(uuid "bce74864-28b0-4450-876a-ee8229fd752e")
 		(property "Sheetname" "Sistemas_solares_1"
-			(at 133.35 28.4984 0)
+			(at 133.35 28.2444 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.778 1.778)
 				)
 				(justify left bottom)
 			)
