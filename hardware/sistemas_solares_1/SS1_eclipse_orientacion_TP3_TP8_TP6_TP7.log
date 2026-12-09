@@ -1,0 +1,20 @@
+LTspice 26.0.1 for Windows
+Circuit: C:\Proyectos\Laboratorio_Analogica\hardware\sistemas_solares_1\SS1_eclipse_orientacion_TP3_TP8_TP6_TP7.net
+Start Time: Wed Dec  9 16:07:03 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 1.963 seconds.
+
+Files loaded:
+C:\Proyectos\Laboratorio_Analogica\hardware\sistemas_solares_1\SS1_eclipse_orientacion_TP3_TP8_TP6_TP7.net
+C:\Users\dylan\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\dylan\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\dylan\AppData\Local\LTspice\lib\sub\LTC.lib
+
