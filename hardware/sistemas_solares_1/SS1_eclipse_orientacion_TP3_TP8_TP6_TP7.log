@@ -1,12 +1,6 @@
-<<<<<<< HEAD
-LTspice 26.0.1 for Windows
-Circuit: C:\Proyectos\Laboratorio_Analogica\hardware\sistemas_solares_1\SS1_eclipse_orientacion_TP3_TP8_TP6_TP7.net
-Start Time: Thu Dec 10 17:41:28 2026
-=======
 LTspice 24.1.9 for Windows
 Circuit: C:\Users\Ezequiel\Documents\LABORATORIO DE ELECTRÓNICA ANALÓGICA\CARPETA DEL FINAL\Laboratorio_Analogica\hardware\sistemas_solares_1\SS1_eclipse_orientacion_TP3_TP8_TP6_TP7.net
 Start Time: Thu Dec 10 19:47:38 2026
->>>>>>> main
 solver = Normal
 Maximum thread count: 8
 tnom = 27
@@ -46,11 +40,7 @@ Gmin = 4.67273e-13
 Gmin = 0
 Gmin stepping succeeded in finding the operating point.
 
-<<<<<<< HEAD
-Total elapsed time: 1.882 seconds.
-=======
 Total elapsed time: 1.280 seconds.
->>>>>>> main
 
 Files loaded:
 C:\Users\Ezequiel\Documents\LABORATORIO DE ELECTRÓNICA ANALÓGICA\CARPETA DEL FINAL\Laboratorio_Analogica\hardware\sistemas_solares_1\SS1_eclipse_orientacion_TP3_TP8_TP6_TP7.net
