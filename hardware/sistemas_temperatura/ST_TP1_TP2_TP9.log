@@ -1,0 +1,51 @@
+LTspice 26.0.1 for Windows
+Circuit: C:\Proyectos\Laboratorio_Analogica\hardware\sistemas_temperatura\ST_TP1_TP2_TP9.net
+Start Time: Fri Dec 11 17:45:11 2026
+
+.step v=0.25
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+C:\Proyectos\Laboratorio_Analogica\hardware\sistemas_temperatura\ST_TP1_TP2_TP9.net(7): WARNING: Specified period is not longer than the sum of Trise, Tfall, and Ton. Increasing period to 0.002.
+
+V2 lm35 0 PULSE(0 1 0 1m 1m 0 1m)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step v=0.45
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step v=0.65
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step v=0.85
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step v=1
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 3.326 seconds.
+
+Files loaded:
+C:\Proyectos\Laboratorio_Analogica\hardware\sistemas_temperatura\ST_TP1_TP2_TP9.net
+C:\Users\dylan\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\dylan\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\dylan\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\dylan\AppData\Local\LTspice\lib\sub\LTC.lib
+

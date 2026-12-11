@@ -1,6 +1,6 @@
 LTspice 26.0.1 for Windows
 Circuit: C:\Proyectos\Laboratorio_Analogica\hardware\sistemas_solares_1\SS1_eclipse_orientacion_TP3_TP8_TP6_TP7.net
-Start Time: Fri Dec 11 16:50:37 2026
+Start Time: Fri Dec 11 18:38:26 2026
 solver = Normal
 Maximum thread count: 16
 tnom = 27
@@ -10,7 +10,7 @@ Direct Newton iteration failed to find operating point.
 Starting Gmin stepping
 Gmin stepping succeeded in finding the operating point.
 
-Total elapsed time: 3.033 seconds.
+Total elapsed time: 3.307 seconds.
 
 Files loaded:
 C:\Proyectos\Laboratorio_Analogica\hardware\sistemas_solares_1\SS1_eclipse_orientacion_TP3_TP8_TP6_TP7.net
