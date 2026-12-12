@@ -1,6 +1,6 @@
 LTspice 26.0.1 for Windows
 Circuit: C:\Proyectos\Laboratorio_Analogica\hardware\sistemas_temperatura\ST_TP1_TP2_TP9.net
-Start Time: Fri Dec 11 17:45:11 2026
+Start Time: Fri Dec 11 20:32:06 2026
 
 .step v=0.25
 solver = Normal
@@ -10,8 +10,8 @@ temp = 27
 method = trap
 C:\Proyectos\Laboratorio_Analogica\hardware\sistemas_temperatura\ST_TP1_TP2_TP9.net(7): WARNING: Specified period is not longer than the sum of Trise, Tfall, and Ton. Increasing period to 0.002.
 
-V2 lm35 0 PULSE(0 1 0 1m 1m 0 1m)
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+V2 NC_01 0 PULSE(0 1 0 1m 1m 0 1m)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Direct Newton iteration failed to find operating point.
 Starting Gmin stepping
 Gmin stepping succeeded in finding the operating point.
@@ -40,7 +40,7 @@ Direct Newton iteration failed to find operating point.
 Starting Gmin stepping
 Gmin stepping succeeded in finding the operating point.
 
-Total elapsed time: 3.326 seconds.
+Total elapsed time: 3.552 seconds.
 
 Files loaded:
 C:\Proyectos\Laboratorio_Analogica\hardware\sistemas_temperatura\ST_TP1_TP2_TP9.net
