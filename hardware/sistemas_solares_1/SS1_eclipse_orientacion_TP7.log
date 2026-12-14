@@ -1,6 +1,6 @@
 LTspice 26.0.1 for Windows
 Circuit: C:\Proyectos\Laboratorio_Analogica\hardware\sistemas_solares_1\SS1_eclipse_orientacion_TP7.net
-Start Time: Tue Dec  8 22:00:30 2026
+Start Time: Mon Dec 14 15:00:34 2026
 solver = Normal
 Maximum thread count: 16
 tnom = 27
@@ -346,7 +346,7 @@ Warning: Simulation tolerance relaxed to achieve convergence from 4.214989606987
 Warning: Simulation tolerance relaxed to achieve convergence from 4.2149896069879483e-03 to 4.2149896069879587e-03 seconds.
 Warning: Simulation tolerance relaxed to achieve convergence from 4.2149896069880195e-03 to 4.2149896069880299e-03 seconds.
 Warning: Simulation tolerance relaxed to achieve convergence from 4.2149896069880897e-03 to 4.2149896069881001e-03 seconds.
-Total elapsed time: 12.680 seconds.
+Total elapsed time: 10.617 seconds.
 
 Files loaded:
 C:\Proyectos\Laboratorio_Analogica\hardware\sistemas_solares_1\SS1_eclipse_orientacion_TP7.net
