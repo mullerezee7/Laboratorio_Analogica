@@ -1,0 +1,21 @@
+LTspice 26.0.1 for Windows
+Circuit: C:\Proyectos\Laboratorio_Analogica\hardware\sistemas_temperatura\ST_TP9_con_latch.net
+Start Time: Mon Dec 14 16:32:26 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Warning: Simulation tolerance relaxed to achieve convergence from 5.9994654886675232e+00 to 5.9994654886675338e+00 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.1999460257223763e+01 to 1.1999460257223866e+01 seconds.
+Total elapsed time: 5.799 seconds.
+
+Files loaded:
+C:\Proyectos\Laboratorio_Analogica\hardware\sistemas_temperatura\ST_TP9_con_latch.net
+C:\Users\dylan\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\dylan\AppData\Local\LTspice\lib\sub\LTC.lib
+
