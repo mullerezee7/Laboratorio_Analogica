@@ -1,6 +1,6 @@
 LTspice 26.0.1 for Windows
-Circuit: C:\Proyectos\Laboratorio_Analogica\hardware\alimentacion\lab5Supervisontensionv2.net
-Start Time: Tue Dec  8 18:07:15 2026
+Circuit: C:\Proyectos\Laboratorio_Analogica\hardware\alimentacion\Sistemas_alimentación.net
+Start Time: Wed Dec 16 22:39:15 2026
 solver = Normal
 Maximum thread count: 16
 tnom = 27
@@ -10,10 +10,10 @@ Direct Newton iteration failed to find operating point.
 Starting Gmin stepping
 Gmin stepping succeeded in finding the operating point.
 
-Total elapsed time: 0.894 seconds.
+Total elapsed time: 0.869 seconds.
 
 Files loaded:
-C:\Proyectos\Laboratorio_Analogica\hardware\alimentacion\lab5Supervisontensionv2.net
+C:\Proyectos\Laboratorio_Analogica\hardware\alimentacion\Sistemas_alimentación.net
 C:\Users\dylan\AppData\Local\LTspice\lib\cmp\standard.dio
 C:\Users\dylan\AppData\Local\LTspice\lib\cmp\standard.bjt
 C:\Users\dylan\AppData\Local\LTspice\lib\cmp\standard.mos
